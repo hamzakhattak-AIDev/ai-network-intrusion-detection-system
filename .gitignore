@@ -1,0 +1,33 @@
+# Virtual Environments
+venv/
+.venv/
+env/
+
+# Python / Jupyter Caches
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# IDE Settings
+.vscode/
+.cursor/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Exclude datasets and splits
+data/
+*.csv
+*.parquet
+*.h5
+*.feather
+*.zip
+*.tar.gz
+
+# Exclude large trained model weights
+models/trained/
+models/artifacts/
+*.joblib
+*.pkl
+*.onnx
