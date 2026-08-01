@@ -1,0 +1,2 @@
+Timestamp,Model,Estimator,Train Samples,Eval Samples,Accuracy,Balanced Acc,Precision (Macro),Recall (Macro),F1 (Macro),F1 (Weighted),Train Time (s),Latency (ms/sample)
+2026-07-31 01:42:47,XGBoost (Test Set),XGBClassifier,1981519,424612,0.998815389108174,0.8667591541048788,0.9335660784123,0.8667591541048788,0.8848447794763443,0.9987827568296453,0.0,0.022481592842411042
